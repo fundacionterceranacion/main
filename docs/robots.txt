@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://dominio-por-confirmar.ec/sitemap.xml
+Sitemap: https://www.galapagostotalservices.com/sitemap.xml
